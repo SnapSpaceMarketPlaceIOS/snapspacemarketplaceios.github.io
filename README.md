@@ -1,0 +1,1 @@
+Install page for iChallenge bubble links (https://snapspacemarketplaceios.github.io/match?id=...). Source lives in the challenge-app repo under marketing/link-site. The Get button points at the TestFlight public link; switch it to the App Store page at release.
